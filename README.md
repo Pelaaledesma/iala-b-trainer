@@ -6,13 +6,21 @@
   <img alt="Vite" src="https://img.shields.io/badge/Vite-build-646cff?style=flat-square">
   <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-CSS-38bdf8?style=flat-square">
   <img alt="Sin backend" src="https://img.shields.io/badge/backend-ninguno-66bb6a?style=flat-square">
+  <img alt="Desplegado en Render" src="https://img.shields.io/badge/desplegado-Render-46e3b7?style=flat-square&logo=render&logoColor=black">
 </p>
 
-<!-- Agregá acá una captura o GIF del simulador, por ejemplo:
-<p align="center"><img src="docs/screenshot.png" alt="Simulador de canal" width="80%"></p>
--->
+<p align="center">
+  <a href="https://iala-b-trainer.onrender.com/"><b>🔗 Probalo online: iala-b-trainer.onrender.com</b></a>
+</p>
+
+<p align="center">
+  <img src="docs/screenshot-balizas.png" alt="Catálogo de balizas: Cardinal Norte de noche, con osciloscopio del ciclo de luz" width="49%">
+  <img src="docs/screenshot-simulador.png" alt="Simulador de canal con vista cenital y evaluación de maniobra" width="49%">
+</p>
 
 Aplicación web interactiva para aprender, identificar y entrenar el **Sistema de Balizamiento Marítimo IALA Región B** y las **luces de buques según el RIPPA** (COLREG 1972). Funciona 100 % en el navegador: no hay backend, base de datos ni APIs externas.
+
+> **Demo:** [iala-b-trainer.onrender.com](https://iala-b-trainer.onrender.com/). Está en el plan gratuito de Render: si nadie lo visitó hace un rato, la primera carga puede tardar unos segundos en despertar.
 
 ## Contenido
 
@@ -52,6 +60,8 @@ src/
 El estado de cada luz se calcula como función pura del tiempo de simulación, tomado con `performance.now()` dentro de un bucle `requestAnimationFrame`. Así no hay deriva acumulada como con `setInterval`.
 
 ## Despliegue en Render (Static Site)
+
+La versión en producción corre en **https://iala-b-trainer.onrender.com/**. Para desplegar tu propia copia:
 
 1. En Render, elegí **New → Blueprint** y seleccioná este repositorio. Render lee `render.yaml`.
 2. O creá un **Static Site** a mano con:
